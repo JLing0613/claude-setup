@@ -1,0 +1,17 @@
+# never commit these: sign-ins, tokens and settings of one computer
+.claude.json
+.credentials.json
+settings.local.json
+.env
+.env.*
+*.pem
+*.key
+
+# notes for the next session
+HANDOVER.md
+
+.DS_Store
+__pycache__/
+*.log
+*.bak*
+/.claude/

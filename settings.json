@@ -1,0 +1,50 @@
+{
+  "model": "opus",
+  "effortLevel": "high",
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "high"
+    },
+    "claude-sonnet-5-5": {
+      "effortLevel": "high"
+    }
+  },
+  "autoCompactWindow": 400000,
+  "autoCompactEnabled": true,
+  "enableWorkflows": true,
+  "statusLine": {
+    "type": "command",
+    "command": "python3 ~/.claude/statusline-context.py"
+  },
+  "tui": "fullscreen",
+  "theme": "dark",
+  "editorMode": "normal",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ~/.claude/hooks/review_hook.py stop",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ~/.claude/hooks/review_hook.py subagent",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+  "enabledPlugins": {
+    "pyright-lsp@claude-plugins-official": true,
+    "superpowers@claude-plugins-official": true
+  }
+}
